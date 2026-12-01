@@ -187,7 +187,7 @@ jobs:
       VERSION: ${{ needs.build.outputs.version }}
     steps:
       - name: Download the build
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: ${{ needs.build.outputs.artifact }}
           path: build
