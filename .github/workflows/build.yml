@@ -1,7 +1,7 @@
 # Builds the game for Windows (our only target platform).
 #
 # - After a merge to main that changes the game (Assets, Packages, ProjectSettings).
-# - On a pull request that changes this file (e.g. a unity-builder update), so a new
+# - On a pull request that changes this file (e.g. a Dependabot unity-builder update), so a new
 #   builder is proven before it lands. "Build Windows" is a required check: on every other PR
 #   it is skipped, which GitHub counts as passed.
 # - On demand from the Actions tab (Build > Run workflow).
